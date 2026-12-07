@@ -295,8 +295,7 @@ function App() {
                 <p className="experience-type">CURRENT ROLE</p>
                 <p>
                   Working across Windows and Linux environments, system
-                  troubleshooting, device management, onboarding and
-                  offboarding, and endpoint security operations.
+                  troubleshooting, device management and endpoint security operations.
                 </p>
               </div>
             </div>
@@ -333,11 +332,15 @@ function App() {
         </section>
       </div>
 
-      <a className="resume-float" href="/resume.pdf" download>
-        <span className="resume-prompt">./</span>
-        DOWNLOAD_RESUME.PDF
-        <FileDown size={20} />
-      </a>
+     <a>
+  className="resume-float"
+  href={`${import.meta.env.BASE_URL}Ujjwal-Gamta-Resume.pdf`}
+  download="Ujjwal-Gamta-Resume.pdf"
+
+  <span className="resume-prompt">./</span>
+  DOWNLOAD_RESUME.PDF
+  <FileDown size={20} />
+</a>
 
       <div className="copyright">
         DESIGNED & BUILT BY UJJWAL GAMTA <span>•</span> 2026
