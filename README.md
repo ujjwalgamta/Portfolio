@@ -1,16 +1,33 @@
-# React + Vite
+# Ujjwal Gamta | Cloud & DevOps Engineer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my portfolio!
 
-Currently, two official plugins are available:
+I'm an Infrastructure and Security Engineer interested in Cloud Computing, DevOps, Linux Administration, and Infrastructure Automation.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About This Portfolio
 
-## React Compiler
+This website is a personal space where I showcase my technical skills, hands-on projects, learning journey, and professional experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## What You'll Find Here
 
-## Expanding the ESLint configuration
+- **About Me** – My background and professional journey.
+- **Skills** – Technologies and tools I work with.
+- **Projects** – Practical projects and technical implementations.
+- **Experience** – My infrastructure and IT experience.
+- **Resume** – My professional CV.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies & Tools
+
+AWS · Linux · Docker · Jenkins · Git · GitHub Actions · Ansible · Python · Bash · VMware · Prometheus · Grafana
+
+## Visit My Portfolio
+
+🌐 **[ujjwalgamta.github.io/Portfolio](https://ujjwalgamta.github.io/Portfolio/)**
+
+## Connect With Me
+
+- GitHub: [ujjwalgamta](https://github.com/ujjwalgamta)
+
+---
+
+*Built with curiosity, continuous learning, and a passion for technology.*
