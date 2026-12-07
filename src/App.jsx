@@ -332,11 +332,11 @@ function App() {
         </section>
       </div>
 
-     <a>
+     <a
   className="resume-float"
   href={`${import.meta.env.BASE_URL}Ujjwal-Gamta-Resume.pdf`}
   download="Ujjwal-Gamta-Resume.pdf"
-
+>
   <span className="resume-prompt">./</span>
   DOWNLOAD_RESUME.PDF
   <FileDown size={20} />
