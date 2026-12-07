@@ -332,15 +332,16 @@ function App() {
         </section>
       </div>
 
-     <a
+<a
   className="resume-float"
-  href={`${import.meta.env.BASE_URL}Ujjwal-Gamta-Resume.pdf`}
-  download="Ujjwal-Gamta-Resume.pdf"
+  href={`${import.meta.env.BASE_URL}Ujjwal_Gamta_CV.pdf`}
+  download="Ujjwal_Gamta_CV.pdf"
 >
   <span className="resume-prompt">./</span>
   DOWNLOAD_RESUME.PDF
   <FileDown size={20} />
 </a>
+
 
       <div className="copyright">
         DESIGNED & BUILT BY UJJWAL GAMTA <span>•</span> 2026
